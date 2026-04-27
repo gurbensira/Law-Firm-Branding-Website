@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>כהן ושות' — משרד עורכי דין</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@300;400;500;700;900&family=Heebo:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#hero" class="logo">כהן ושות'</a>
+      <ul class="nav-links">
+        <li><a href="#hero">ראשי</a></li>
+        <li><a href="#practice">תחומי עיסוק</a></li>
+        <li><a href="#team">הצוות</a></li>
+        <li><a href="#contact">צור קשר</a></li>
+      </ul>
+      <a href="#contact" class="btn btn-outline nav-cta">קביעת פגישה</a>
+      <button class="hamburger" id="hamburger" aria-label="פתח תפריט">
+        <i data-lucide="menu"></i>
+      </button>
+    </div>
+    <div class="mobile-menu" id="mobileMenu">
+      <ul>
+        <li><a href="#hero" class="mobile-link">ראשי</a></li>
+        <li><a href="#practice" class="mobile-link">תחומי עיסוק</a></li>
+        <li><a href="#team" class="mobile-link">הצוות</a></li>
+        <li><a href="#contact" class="mobile-link">צור קשר</a></li>
+        <li><a href="#contact" class="mobile-link mobile-cta">קביעת פגישה</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="hero">
+    <div class="container">
+      <div class="hero-inner">
+
+        <!-- Text — right column in RTL -->
+        <div class="hero-content fade-in">
+          <span class="eyebrow">משרד עורכי דין</span>
+          <h1>מחויבים לצדק.<br />מוקדשים לך.</h1>
+          <p>ניסיון של עשרות שנים בייצוג לקוחות פרטיים ועסקיים.<br />אנחנו כאן כדי להגן על הזכויות שלך.</p>
+          <div class="hero-buttons">
+            <a href="#contact" class="btn btn-primary">קביעת פגישה</a>
+            <a href="#practice" class="btn btn-ghost">תחומי עיסוק</a>
+          </div>
+        </div>
+
+        <!-- Image placeholder — left column in RTL -->
+        <div class="hero-image fade-in" aria-hidden="true">
+          <div class="hero-image-inner">
+            <!--
+              Replace this div with an <img> tag when your photo is ready:
+              <img src="assets/images/hero.jpg" alt="משרד עורכי דין כהן ושות'" />
+            -->
+            <i data-lucide="image" class="placeholder-icon"></i>
+            <span class="placeholder-label">הכנס תמונה כאן</span>
+            <code>assets/images/hero.jpg</code>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== STATS BAR ===== -->
+  <div class="stats-bar">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat fade-in">
+          <span class="stat-number">25+</span>
+          <span class="stat-label">שנות ניסיון</span>
+        </div>
+        <div class="stat-divider" aria-hidden="true"></div>
+        <div class="stat fade-in">
+          <span class="stat-number">500+</span>
+          <span class="stat-label">לקוחות מרוצים</span>
+        </div>
+        <div class="stat-divider" aria-hidden="true"></div>
+        <div class="stat fade-in">
+          <span class="stat-number">98%</span>
+          <span class="stat-label">הצלחה בתיקים</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== PRACTICE AREAS ===== -->
+  <section class="section" id="practice">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="eyebrow">המומחיות שלנו</span>
+        <h2>תחומי עיסוק</h2>
+        <p>אנו מציעים ייעוץ משפטי מקיף במגוון תחומים, עם מחויבות לתוצאות הטובות ביותר עבור לקוחותינו.</p>
+      </div>
+      <div class="cards-grid">
+        <div class="card fade-in">
+          <div class="card-icon"><i data-lucide="briefcase"></i></div>
+          <h3>דיני עבודה</h3>
+          <p>ייצוג עובדים ומעסיקים בסכסוכי עבודה, פיטורין, הסכמי העסקה ותביעות פיצויים.</p>
+        </div>
+        <div class="card fade-in">
+          <div class="card-icon"><i data-lucide="building-2"></i></div>
+          <h3>נדל"ן</h3>
+          <p>ליווי עסקאות נדל"ן, חוזי שכירות ומכר, ייצוג בסכסוכי מקרקעין ורישוי.</p>
+        </div>
+        <div class="card fade-in">
+          <div class="card-icon"><i data-lucide="heart-handshake"></i></div>
+          <h3>דיני משפחה</h3>
+          <p>גירושין, משמורת ילדים, מזונות, הסכמי ממון וייצוג רגיש בעניינים אישיים.</p>
+        </div>
+        <div class="card fade-in">
+          <div class="card-icon"><i data-lucide="scale"></i></div>
+          <h3>ליטיגציה מסחרית</h3>
+          <p>ייצוג בסכסוכים עסקיים, תביעות חוזיות וניהול הליכים משפטיים מורכבים.</p>
+        </div>
+        <div class="card fade-in">
+          <div class="card-icon"><i data-lucide="globe"></i></div>
+          <h3>הגירה</h3>
+          <p>אשרות עבודה, אזרחות, מעמד קבע וייצוג מול רשויות ההגירה והביקורת.</p>
+        </div>
+        <div class="card fade-in">
+          <div class="card-icon"><i data-lucide="landmark"></i></div>
+          <h3>דיני חברות</h3>
+          <p>הקמת חברות, מיזוגים ורכישות, ממשל תאגידי וניסוח חוזים מסחריים.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TEAM ===== -->
+  <section class="section section-alt" id="team">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="eyebrow">האנשים מאחורינו</span>
+        <h2>הצוות שלנו</h2>
+        <p>עורכי דין מנוסים עם מחויבות אישית עמוקה לכל לקוח ולקוחה.</p>
+      </div>
+      <div class="team-grid">
+        <div class="team-card fade-in">
+          <div class="avatar" data-initials="דכ"></div>
+          <h3>עו"ד דוד כהן</h3>
+          <span class="attorney-title">שותף מייסד</span>
+          <p>מעל 25 שנות ניסיון בדיני עבודה ומשפט מסחרי. בוגר הפקולטה למשפטים של אוניברסיטת תל אביב.</p>
+        </div>
+        <div class="team-card fade-in">
+          <div class="avatar" data-initials="מל"></div>
+          <h3>עו"ד מיכל לוי</h3>
+          <span class="attorney-title">שותפה בכירה</span>
+          <p>מומחית בדיני משפחה ונדל"ן עם 18 שנות ניסיון. מוכרת כאחת מעורכות הדין המובילות בתחומה.</p>
+        </div>
+        <div class="team-card fade-in">
+          <div class="avatar" data-initials="יב"></div>
+          <h3>עו"ד יונתן ברק</h3>
+          <span class="attorney-title">עורך דין</span>
+          <p>מתמחה בדיני חברות, הגירה וליטיגציה מסחרית. בעל ניסיון בעבודה מול חברות רב-לאומיות.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="eyebrow">נשמח לשמוע ממך</span>
+        <h2>צור קשר</h2>
+      </div>
+      <div class="contact-grid">
+        <!-- Form on the right (first in RTL grid) -->
+        <form class="contact-form fade-in" id="contactForm" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">שם מלא</label>
+              <input type="text" id="name" name="name" placeholder="ישראל ישראלי" required />
+            </div>
+            <div class="form-group">
+              <label for="email">אימייל</label>
+              <input type="email" id="email" name="email" placeholder="your@email.com" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="subject">נושא</label>
+            <input type="text" id="subject" name="subject" placeholder="במה נוכל לעזור?" required />
+          </div>
+          <div class="form-group">
+            <label for="message">הודעה</label>
+            <textarea id="message" name="message" rows="5" placeholder="כתוב את פנייתך כאן..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary">שלח פנייה</button>
+          <div class="form-success" id="formSuccess">
+            <i data-lucide="check-circle"></i>
+            <span>פנייתך התקבלה! נחזור אליך בהקדם.</span>
+          </div>
+        </form>
+        <!-- Details on the left (second in RTL grid) -->
+        <div class="contact-details fade-in">
+          <h3>פרטי התקשרות</h3>
+          <ul class="contact-list">
+            <li>
+              <div class="contact-icon"><i data-lucide="map-pin"></i></div>
+              <div>
+                <strong>כתובת</strong>
+                <span>רחוב ויצמן 10, תל אביב</span>
+              </div>
+            </li>
+            <li>
+              <div class="contact-icon"><i data-lucide="phone"></i></div>
+              <div>
+                <strong>טלפון</strong>
+                <span>03-1234567</span>
+              </div>
+            </li>
+            <li>
+              <div class="contact-icon"><i data-lucide="mail"></i></div>
+              <div>
+                <strong>אימייל</strong>
+                <span>info@cohen-law.co.il</span>
+              </div>
+            </li>
+            <li>
+              <div class="contact-icon"><i data-lucide="clock"></i></div>
+              <div>
+                <strong>שעות פעילות</strong>
+                <span>ראשון–חמישי: 09:00–18:00</span>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <p>© 2024 כהן ושות' — משרד עורכי דין. כל הזכויות שמורות.</p>
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
